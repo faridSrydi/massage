@@ -116,16 +116,16 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 .batt-hero{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px;
   border-radius:16px;background:var(--bg);border:1px solid var(--line)}
 .batt-hero-l{display:flex;align-items:center;gap:12px}
-.batt-big{font-size:34px;font-weight:600;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.batt-big{font-size:26px;font-weight:600;line-height:1.1;letter-spacing:-.02em}
 .batt-volt{font-size:13px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
 .chg-badge{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:99px;
   font-size:12.5px;font-weight:600;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
 .chg-badge svg{width:13px;height:13px;display:none}
 .chg-badge.on{background:var(--chg-bg);color:var(--chg);border-color:var(--chg)}
 .chg-badge.on svg{display:block;animation:boltPulse 1.4s ease-in-out infinite}
-.batt-bar{height:8px;border-radius:99px;background:var(--track);overflow:hidden}
-.batt-bar i{display:block;height:100%;width:0%;border-radius:99px;background:var(--accent);
-  transition:width .5s var(--ease),background .3s}
+.batt-bars{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.batt-bars i{display:block;height:12px;border-radius:99px;background:var(--track);
+  transition:background .3s var(--ease),opacity .3s}
 .set-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:2px 0}
 .set-info{display:flex;flex-direction:column;gap:2px}
 .set-info b{font-size:14.5px;font-weight:600;color:var(--ink)}
