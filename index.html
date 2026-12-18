@@ -15,16 +15,17 @@
   <header>
     <h1>Message Pillow</h1>
     <div class="head-r">
-      <button type="button" class="batt-pill na" id="battPill" title="Lihat detail baterai">
+      <button type="button" class="batt-pill na" id="battPill" title="Lihat detail baterai" aria-label="Status baterai">
         <svg class="bolt" viewBox="0 0 14 18" fill="currentColor" aria-hidden="true">
           <path d="M8.5 0L1 10.2h5.1L4.8 18 13 7.4H7.8L8.5 0z"/>
         </svg>
-        <svg viewBox="0 0 24 14" aria-hidden="true">
-          <rect x="1" y="1.5" width="18" height="11" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
-          <rect x="20.5" y="4.5" width="2.2" height="5" rx="1" fill="currentColor"/>
-          <rect id="battPillFill" x="3.2" y="3.7" width="0" height="6.6" rx="1.2" fill="currentColor"/>
+        <svg class="batt-ico" viewBox="0 0 26 14" aria-hidden="true">
+          <rect x="1" y="1.5" width="20" height="11" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <rect x="22.5" y="4.5" width="2.2" height="5" rx="1" fill="currentColor"/>
+          <rect class="pbar" id="bpBar1" x="3.2" y="3.7" width="4.4" height="6.6" rx="1.1" fill="currentColor"/>
+          <rect class="pbar" id="bpBar2" x="8.8" y="3.7" width="4.4" height="6.6" rx="1.1" fill="currentColor"/>
+          <rect class="pbar" id="bpBar3" x="14.4" y="3.7" width="4.4" height="6.6" rx="1.1" fill="currentColor"/>
         </svg>
-        <span id="battPillTxt">--%</span>
       </button>
       <button class="conn" id="connect"><i class="dot"></i><span>Hubungkan</span></button>
     </div>
@@ -143,7 +144,7 @@
       <div class="batt-hero">
         <div class="batt-hero-l">
           <div>
-            <div class="batt-big" id="battPctBig">--%</div>
+            <div class="batt-big" id="battLevelTxt">--</div>
             <div class="batt-volt" id="battVoltTxt">Belum terhubung</div>
           </div>
         </div>
@@ -154,7 +155,9 @@
           <span id="chgTxt">Baterai</span>
         </span>
       </div>
-      <div class="batt-bar"><i id="battBarFill"></i></div>
+      <div class="batt-bars" id="battBars" aria-label="Indikator 3 bar baterai">
+        <i id="bb1"></i><i id="bb2"></i><i id="bb3"></i>
+      </div>
       <div class="row">
         <span>Kalibrasi Tegangan</span>
         <div>
@@ -197,7 +200,8 @@
       <h2>Panduan Tombol Fisik</h2>
       <div class="guide">
         <div><span>Tekan 1x singkat</span><b>Pelan → Sedang → Kencang → Off</b></div>
-        <div><span>Tekan 2x cepat</span><b>Nyalakan LED</b></div>
+        <div><span>Tekan 2x cepat</span><b>Nyalakan / Matikan LED</b></div>
+        <div><span>Tekan 3x cepat</span><b>Aktifkan / Matikan Bluetooth</b></div>
         <div><span>Tekan tahan 1,2 detik</span><b>Mode Timer</b></div>
       </div>
     </section>
