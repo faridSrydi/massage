@@ -46,12 +46,14 @@ h1{font-size:20px;font-weight:600;letter-spacing:-.01em}
 h2{font-size:16px;font-weight:600}
 .head-r{display:flex;align-items:center;gap:8px}
 
-.batt-pill{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:99px;
-  border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;
-  font-variant-numeric:tabular-nums;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
-.batt-pill svg{width:18px;height:14px;flex-shrink:0}
+.batt-pill{display:inline-flex;align-items:center;gap:5px;padding:8px 11px;border-radius:99px;
+  border:1px solid var(--line);background:var(--surface);color:var(--accent);
+  cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.batt-pill .batt-ico{width:24px;height:14px;flex-shrink:0}
+.batt-pill .pbar{opacity:.14;transition:opacity .25s}
+.batt-pill .pbar.on{opacity:1}
 .batt-pill .bolt{width:12px;height:14px;color:var(--chg);display:none;animation:boltPulse 1.4s ease-in-out infinite}
-.batt-pill.chg{background:var(--chg-bg);border-color:var(--chg);color:var(--ink)}
+.batt-pill.chg{background:var(--chg-bg);border-color:var(--chg);color:var(--chg)}
 .batt-pill.chg .bolt{display:block}
 .batt-pill.low{color:var(--danger);border-color:var(--danger)}
 .batt-pill.med{color:var(--warn)}
